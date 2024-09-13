@@ -1,1 +1,1 @@
-https://snu4t-api-dev.wafflestudio.com/webjars/swagger-ui/index.html#/
+https://snutt-api-dev.wafflestudio.com/webjars/swagger-ui/index.html#/
